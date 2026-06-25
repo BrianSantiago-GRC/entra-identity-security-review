@@ -1,3 +1,17 @@
+<!-- recruiter-review:start -->
+## Recruiter Quick Review
+
+**Best-fit roles:** IT Support Specialist, Microsoft 365 Support, Identity Support, IAM Support, Junior SOC, Security Support, GRC Analyst, IT Compliance, access review support.
+
+**What this proves:** I can review Microsoft Entra ID identity evidence, document MFA/authentication posture, inspect admin role risk, read sign-in activity, and turn identity findings into clear recommendations.
+
+**Search keywords:** Microsoft Entra ID, Azure AD, Microsoft 365, IAM, identity security, access review, MFA, Conditional Access, Security Defaults, admin roles, sign-in logs, least privilege, audit evidence, GRC, SOC, documentation.
+
+**Start here:** [RECRUITER_REVIEW.md](RECRUITER_REVIEW.md)
+
+**Honest scope:** Portfolio identity security review using redacted/sanitized evidence. This does not claim enterprise identity program ownership or senior IAM architecture.
+<!-- recruiter-review:end -->
+
 # Entra ID Identity Security Review
 
 ## Purpose
