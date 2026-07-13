@@ -1,100 +1,45 @@
-<!-- recruiter-review:start -->
-## Recruiter Quick Review
+# Microsoft Entra ID Security Review
 
-**Best-fit roles:** IT Support Specialist, Microsoft 365 Support, Identity Support, IAM Support, Junior SOC, Security Support, GRC Analyst, IT Compliance, access review support.
+**A redacted identity-control walkthrough connecting Microsoft 365 support work to access, authentication, and audit evidence.**
 
-**What this proves:** I can review Microsoft Entra ID identity evidence, document MFA/authentication posture, inspect admin role risk, read sign-in activity, and turn identity findings into clear recommendations.
+## Problem, Action, Result
 
-**Search keywords:** Microsoft Entra ID, Azure AD, Microsoft 365, IAM, identity security, access review, MFA, Conditional Access, Security Defaults, admin roles, sign-in logs, least privilege, audit evidence, GRC, SOC, documentation.
+**Problem:** Identity risk is spread across user accounts, authentication methods, tenant defaults, privileged roles, sign-in records, and access-review processes.
 
-**Start here:** [RECRUITER_REVIEW.md](RECRUITER_REVIEW.md)
+**Action:** I walked through a Microsoft Entra tenant, captured sanitized administrative views, reviewed the available identity controls, and documented findings and recommended next steps.
 
-**Honest scope:** Portfolio identity security review using redacted/sanitized evidence. This does not claim enterprise identity program ownership or senior IAM architecture.
-<!-- recruiter-review:end -->
+**Result:** This repository provides a repeatable review path for a support, IAM, security, or compliance conversation. It demonstrates evidence collection and control reasoning; it does not claim that every recommended policy was deployed.
 
-# Entra ID Identity Security Review
+## 90-Second Review
 
-## Purpose
+1. Read [`docs/identity-security-review.md`](docs/identity-security-review.md).
+2. Inspect the [Security Defaults](screenshots/04-security-defaults.png) and [roles](screenshots/05-roles-and-administrators.png) evidence.
+3. Review [`docs/findings-and-recommendations.md`](docs/findings-and-recommendations.md).
+4. Check the [`access-review checklist`](evidence/access-review-checklist.md).
 
-This project documents a practical Microsoft Entra ID identity security review using sanitized screenshots and evidence. The goal is to show operational identity/security awareness across MFA posture, Security Defaults, authentication methods, admin roles, sign-in logs, Conditional Access concepts, and access review thinking.
+## Evidence Map
 
-This is a portfolio project for junior cybersecurity, security operations, and GRC/compliance roles. It is based on real Microsoft 365/Entra administrative workflows, but all screenshots used here are redacted.
-
-## Scope
-
-- Microsoft Entra tenant overview
-- Active users / test account review
-- Authentication methods and authentication strengths
-- Security Defaults status
-- Roles and administrators review
-- Sign-in log review
-- Conditional Access overview and policy recommendations
-- Access review checklist
-- Findings and recommendations
-
-## Tools Used
-
-- Microsoft Entra admin center
-- Microsoft 365 admin context
-- Markdown documentation
-- Redacted screenshot evidence
+| Evidence | What it shows | Boundary |
+|---|---|---|
+| [Tenant overview](screenshots/01-entra-admin-overview.png) | Access to and navigation of the Entra admin surface | Redacted portfolio tenant context |
+| [Active users](screenshots/02-active-users-test-accounts.png) | User-review surface and test-account context | No production user details shown |
+| [Authentication methods](screenshots/03-authentication-methods.png) | Authentication configuration review surface | Does not prove organization-wide MFA adoption |
+| [Security Defaults](screenshots/04-security-defaults.png) | Baseline protection setting review | Point-in-time configuration evidence |
+| [Roles and administrators](screenshots/05-roles-and-administrators.png) | Privileged-role review surface | Does not claim privileged-access program ownership |
+| [Sign-in logs](screenshots/06-sign-in-logs.png) | Sign-in review location and fields | The capture does not contain a populated incident event |
+| [Conditional Access](screenshots/07-conditional-access-overview.png) | Policy design surface and licensing context | Recommendations, not deployment ownership |
+| [Access-review checklist](screenshots/08-access-review-checklist.png) | Rendered portfolio documentation | Generated from the Markdown workflow, not a live tool |
+| [Findings](screenshots/09-findings-and-recommendations.png) | Rendered findings summary | Recommendations require owner validation |
+| [My Access](screenshots/10-my-access-overview.png) | End-user access-review surface | Redacted portfolio context |
 
 ## Skills Demonstrated
 
-- Identity and access management review
-- MFA and authentication posture documentation
-- Security Defaults review
-- Admin role risk awareness
-- Sign-in log review
-- Conditional Access policy awareness
-- Access review and GRC evidence organization
-- Clear findings and remediation recommendations
+Microsoft Entra ID | Microsoft 365 | identity lifecycle | MFA posture | Security Defaults | admin-role review | sign-in review | Conditional Access concepts | least privilege | access-review documentation
 
-## Evidence
+## Scope Boundary
 
-| Evidence | Screenshot |
-|---|---|
-| Entra admin overview | `screenshots/01-entra-admin-overview.png` |
-| Active users / test accounts | `screenshots/02-active-users-test-accounts.png` |
-| Authentication methods | `screenshots/03-authentication-methods.png` |
-| Security Defaults | `screenshots/04-security-defaults.png` |
-| Roles and administrators | `screenshots/05-roles-and-administrators.png` |
-| Sign-in logs | `screenshots/06-sign-in-logs.png` |
-| Conditional Access overview | `screenshots/07-conditional-access-overview.png` |
-| Access review checklist | `screenshots/08-access-review-checklist.png` |
-| Findings and recommendations | `screenshots/09-findings-and-recommendations.png` |
-| My Access overview | `screenshots/10-my-access-overview.png` |
+This is a portfolio identity-security review using sanitized evidence. It does not represent enterprise IAM ownership, a production Conditional Access rollout, privileged identity management administration, or proof that remediation was implemented.
 
-## Documentation
+## Interview Summary
 
-- `docs/identity-security-review.md`
-- `docs/security-defaults-review.md`
-- `docs/conditional-access-design.md`
-- `docs/admin-role-review.md`
-- `docs/findings-and-recommendations.md`
-- `evidence/access-review-checklist.md`
-- `evidence/sign-in-log-review.md`
-
-## Key Findings
-
-- Security Defaults were reviewed as a baseline identity protection control.
-- Authentication methods and strengths were reviewed to understand MFA posture.
-- Admin role exposure was identified as a high-value review area.
-- Sign-in logs were reviewed as operational evidence for identity monitoring.
-- Conditional Access was reviewed as a recommended policy layer where licensing supports it.
-- Access review documentation was created to show how identity evidence can support GRC and audit readiness.
-
-## Limitations
-
-- Screenshots are sanitized and redacted to avoid exposing organization, tenant, user, domain, or sign-in details.
-- This project does not claim ownership of an enterprise identity program.
-- This project does not claim a full Conditional Access deployment unless a policy was actually deployed.
-- Roles and administrators evidence uses a full redacted roles page screenshot.
-
-## Interview Talking Point
-
-This project shows how I review identity security controls in Microsoft Entra, document evidence, identify access and privilege risks, and translate findings into practical recommendations. It connects my Microsoft 365 and IT support experience with security operations and GRC-focused work.
-
-## Future Improvements
-
-- Add example Conditional Access policy design screenshots from a lab tenant if licensing allows.
+> I reviewed the identity-control surfaces that support teams and junior security analysts touch most often: users, authentication methods, baseline protections, privileged roles, sign-in records, and access-review evidence. I documented what each screen could support, separated observed settings from recommendations, and preserved the limits of the evidence.
